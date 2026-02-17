@@ -1,0 +1,6 @@
+bcrypt
+tabulate
+pandas
+matplotlib
+numpy
+fpdf

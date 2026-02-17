@@ -1,0 +1,13 @@
+prefix=D:/python class projects/IncomeExpanceTracker/venv-financetracker/Library
+exec_prefix=D:/python class projects/IncomeExpanceTracker/venv-financetracker/Library
+libdir=D:/python class projects/IncomeExpanceTracker/venv-financetracker/Library/lib
+sharedlibdir=D:/python class projects/IncomeExpanceTracker/venv-financetracker/Library/lib
+includedir=D:/python class projects/IncomeExpanceTracker/venv-financetracker/Library/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.3.1
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}
